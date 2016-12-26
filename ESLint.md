@@ -1,5 +1,3 @@
-# ESLint
-
 The minimum configuration required to enable `ESLint` for the project is to `npm install` the following dependencies:
 * babel-eslint
 * eslint

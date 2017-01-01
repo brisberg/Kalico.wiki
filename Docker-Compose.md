@@ -11,3 +11,8 @@ You can launch the fleet with the following command:
 `docker-compose -f .docker-compose/development.yml up`
 
 Which will produce a interleaved console output of all the services.
+
+
+Additional Reading:
+* https://docs.docker.com/compose/networking/
+* 

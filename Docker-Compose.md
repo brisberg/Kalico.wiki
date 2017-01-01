@@ -13,6 +13,21 @@ You can launch the fleet with the following command:
 Which will produce a interleaved console output of all the services.
 
 
+### Database Connection
+
+To make sure the database container is running and initialized before the backend tries to connect, use the callback on the `mongoose.connect` call like this:
+
+```
+mongoose.connect(connectionString, function () {
+    var db = mongoose.connection;
+    db.on('error', console.error.bind(console, 'connection error'));
+    db.once('open', function callbck() {
+        console.log('Mongoose connected at: ', connectionString);
+    });
+  });
+```
+
+
 Additional Reading:
 * https://docs.docker.com/compose/networking/
 * 

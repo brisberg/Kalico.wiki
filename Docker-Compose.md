@@ -29,5 +29,5 @@ mongoose.connect(connectionString, function () {
 
 
 Additional Reading:
+* https://blog.docker.com/2015/04/easily-configure-apps-for-multiple-environments-with-compose-1-2-and-much-more/
 * https://docs.docker.com/compose/networking/
-* 

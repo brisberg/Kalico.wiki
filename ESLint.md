@@ -29,3 +29,5 @@ Then register the linter in either your `Sublime User Settings`, or your `Sublim
 ```
 
 *Note*: `ESLint` will not play nicely with `JSHint` if you already have that running on your project. I recommend using only `ESLint` for React projects.
+
+Why ESLint?: https://www.sitepoint.com/comparison-javascript-linting-tools/
